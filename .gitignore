@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# PaddleOCR / model caches & outputs
+.paddleocr/
+.paddlex/
+ocr_out/
+*.log
+
+# Local artifacts
+/tmp/
+output/

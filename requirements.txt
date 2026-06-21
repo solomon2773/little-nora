@@ -1,0 +1,12 @@
+# PaddleOCR on Databricks Serverless GPU.
+#
+# paddlepaddle-gpu is NOT pinned here because the correct wheel depends on the
+# GPU's CUDA version and must come from PaddlePaddle's CUDA-specific index, not
+# PyPI. Install it explicitly per accelerator (see README):
+#
+#   A10  (CUDA 12.4): pip install paddlepaddle-gpu==3.3.0 -i https://www.paddlepaddle.org.cn/packages/stable/cu123/
+#   H100 (CUDA 12.9): pip install paddlepaddle-gpu==3.3.0 -i https://www.paddlepaddle.org.cn/packages/stable/cu129/
+#
+# These are safe to install from PyPI:
+paddleocr>=3.2.0
+serverless_gpu
